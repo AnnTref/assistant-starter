@@ -10,13 +10,21 @@ async def command_start(message: types.Message):
     print(message.chat.first_name)
     await message.answer(f"Привет! {message.chat.first_name}", reply_markup=main_menu_keyboard)
 
+
+@router.message(Command('info'))
+async def command_info(message: types.Message):
+    text = """
+    Я бот ассистент.
+    """
+    await message.answer(f"{text}")
+
 @router.message(Command('help'))
 async def command_help(message: types.Message):
     text = """
     Что я умею
     1) /start - Запуск бота и приветствие
     2) /info - Информация о боте
-    3) /help - Помощь
+    3) /form - Анкета FSM
     """
     await message.answer(f"{text}")
 
