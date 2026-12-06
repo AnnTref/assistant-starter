@@ -4,7 +4,7 @@ from db.chatbot.session import Base
 
 class Message(Base):
     __tablename__ = 'message'
-    id = Column(Integer, ForeignKey('user.id'))
+    id = Column(Integer, primary_key=True)
     user = Column(Integer, nullable=False)
     text = Column(String, nullable=False)
     created_at = Column(String, nullable=False)
