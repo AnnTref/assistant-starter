@@ -51,4 +51,4 @@ async def city_entered(message: types.Message, state: FSMContext):
 
 @router.message(Form.city)
 async def city_invalid_input(message: types.Message):
-    await message.answer("Пожалуйста, введите имя на кириллице и без цифр")
+    await message.answer("Пожалуйста, введите город на кириллице и без цифр")

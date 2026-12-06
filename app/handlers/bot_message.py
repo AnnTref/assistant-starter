@@ -17,3 +17,4 @@ async def on_about_button(message: types.Message):
 @router.message(F.text & ~F.text.startswith('/'))
 async def echo(message: types.Message):
     text = message.text
+    await message.answer(text)
