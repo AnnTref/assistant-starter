@@ -25,6 +25,7 @@ async def command_help(message: types.Message):
     1) /start - Запуск бота и приветствие
     2) /info - Информация о боте
     3) /form - Анкета FSM
+    4) /last - Последние 5 записей
     """
     await message.answer(f"{text}")
 

@@ -4,5 +4,4 @@ from .message import Message
 __all__ = [
     "User",
     "Message",
-    "MessageHistory",
 ]

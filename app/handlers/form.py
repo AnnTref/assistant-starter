@@ -2,6 +2,8 @@ from aiogram import Router, types, F
 from aiogram.filters.command import Command
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.context import FSMContext
+import logging
+from db.save_form import save_form
 
 router = Router()
 
@@ -39,6 +41,22 @@ async def city_entered(message: types.Message, state: FSMContext):
 
     name = data.get('input_name')
     city = data.get('input_city')
+
+    try:
+        await save_form(
+            tg_id=message.from_user.id,
+            name=name,
+            city=city,
+        )
+    except Exception:
+        logging.exception("Ошибка сохранения анкеты")
+
+        await message.answer(
+            "Не удалось сохранить анкету. "
+            "Пожалуйста, попробуйте ввести данные ещё раз."
+        )
+        return
+
 
     result_text = f"""
         Итого:

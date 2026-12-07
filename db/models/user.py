@@ -24,4 +24,4 @@ class User(Base):
         nullable=True,
     )
 
-message = relationship("Message", back_populates="user")
+#message = relationship("Message", back_populates="user")

@@ -4,14 +4,15 @@ from db.chatbot.session import Base
 
 class Message(Base):
     __tablename__ = 'message'
+
     id: Mapped[int] = mapped_column(
         Integer,
+        ForeignKey("user.id"),
         primary_key=True,
         autoincrement=True,
     )
-    user: Mapped[int] = mapped_column(
+    user_id: Mapped[int] = mapped_column(
         Integer,
-        unique=True,
         nullable=False,
         index=True,
     )
