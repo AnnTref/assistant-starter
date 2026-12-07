@@ -1,7 +1,7 @@
 import asyncio
 from db.chatbot.session import Base, engine
-from models.user import User
-from models.message import Message
+from db.models.user import User
+from db.models.message import Message
 #from db.chatbot.session import SessionLocal
 
 

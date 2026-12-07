@@ -19,7 +19,7 @@ class User(Base):
         String,
         nullable=True,
     )
-    city = Mapped[str | None] = mapped_column(
+    city: Mapped[str | None] = mapped_column(
         String,
         nullable=True,
     )

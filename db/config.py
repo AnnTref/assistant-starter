@@ -1,1 +1,1 @@
-DATABASE_URL = "sqlite:///chatbot.db"
+DATABASE_URL = "sqlite+aiosqlite:///tbot.db"
