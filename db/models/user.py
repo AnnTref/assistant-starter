@@ -23,5 +23,3 @@ class User(Base):
         String,
         nullable=True,
     )
-
-#message = relationship("Message", back_populates="user")

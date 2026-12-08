@@ -29,10 +29,10 @@ async def command_help(message: types.Message):
     """
     await message.answer(f"{text}")
 
-@router.message(Command('лиса'))
-async def command_fox(message: types.Message, bot: Bot):
-    #image_fox = await async_fox()
-    # print(image_fox)
-    # await message.answer_photo(image_fox)
-    image_fox = await async_fox()
-    await bot.send_photo(message.chat.id, image_fox)
+# @router.message(Command('лиса'))
+# async def command_fox(message: types.Message, bot: Bot):
+#     #image_fox = await async_fox()
+#     # print(image_fox)
+#     # await message.answer_photo(image_fox)
+#     image_fox = await async_fox()
+#     await bot.send_photo(message.chat.id, image_fox)

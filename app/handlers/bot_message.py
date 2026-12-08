@@ -6,7 +6,6 @@ router = Router()
 @router.message(F.text == "FAQ")
 async def on_faq_button(message: types.Message):
     await message.answer(f"Это тестовое FAQ")
-    #await message.answer(f"Можно спросить у ИИ, выберите кнопку")
 
 
 @router.message(F.text == "О нас")
